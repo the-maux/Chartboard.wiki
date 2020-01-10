@@ -1,1 +1,1 @@
-Welcome to the Chartboard wiki!
+Welcome to the tipboard wiki!
