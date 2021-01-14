@@ -1,1 +1,1 @@
-_Made with :heart: for you_
+_Made with :heart: for you :biohazard: under Covid-19 containment_

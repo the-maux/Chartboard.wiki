@@ -1,42 +1,31 @@
-## Requirement
-* [Introduction]() _wip_
-* [The fork]() _wip_
-* [Diff Tipboard 1.0 vs 2.0]() _wip_
-* [Demo]() _wip_
+### :construction:  W.I.P :warning:
+
+## Overview
+* :house: [Home](https://github.com/the-maux/Chartboard/wiki)
+* :children_crossing: [Basic Usage](https://github.com/the-maux/Chartboard/wiki/Basic-Usage)
+* :fireworks: [Exemples](https://github.com/the-maux/Chartboard/wiki/Live-exemple)
 
 ## Usage
 
-* **Quick Integration** 📊
-  * [Eazy deploy](https://github.com/the-maux/tipboard/wiki/Eazy-Deploy) _wip_
-  * [Default Config]() _wip_
-  * [Sensors Usage]() _wip_
+* **Chartboard Usage** 
+  * :snake: [Local Build](https://github.com/the-maux/Chartboard/wiki/Local-configuration) 
+  * :cloud_with_lightning: [Cloud deploy](https://github.com/the-maux/Chartboard/wiki/Quick-Deploy-&-Install)
+  * :open_file_folder: [Configuration](https://github.com/the-maux/Chartboard/wiki/Dashboard-Config-File) 
+  * :electric_plug: [API](https://github.com/the-maux/Chartboard/wiki/API) 
+  * :no_entry: [Windows](https://github.com/the-maux/Chartboard/wiki/Windows-Usage) 
 
-* **Continuous Integration** 🔨
-  * [Mecanism]() _wip_
-  * [Gitlab-CI]() _wip_
-  * [CircleCI]() _wip_
-  * [Security]() _wip_
+* :bar_chart: **Tiles Usage** 
+  *  [Gauges tiles](https://github.com/the-maux/Chartboard/wiki/gauges) 
+  *  [Lines & Cumul](https://github.com/the-maux/Chartboard/wiki/linesChart) 
+  *  [Bar & Dougnuts](https://github.com/the-maux/Chartboard/wiki/BarChart) 
+  *  [Radar & Pie](https://github.com/the-maux/Chartboard/wiki/Radar) 
+  *  [Stream & Iframe](https://github.com/the-maux/Chartboard/wiki/StreamAndIframe) 
+  *  [Text tiles](https://github.com/the-maux/Chartboard/wiki/Text-tiles-usage) 
+  *  [Custom tile](https://github.com/the-maux/Chartboard/wiki/CustomTile) 
 
 ## Development
-* **WebServer**
-  * [API](https://github.com/the-maux/tipboard/wiki/API) _wip_
-  * [WebSocket]() _wip_
-  * [XmlParser]() _wip_
-  * [RedisController]() _wip_
-  * [Tiles]() _wip_
-    * [ChartJS]() _wip_
-    * [Add you tile]() _wip_
-    * [Default Data]() _wip_
-  * [Tests]() _wip_
-    * [Quality Source]() _wip_
-    * [Test Coverage]() _wip_
 
-* **Javascript**
-  * [flipboard]() _wip_
-  * [tiles JS]() _wip_
-  * [tipboard core]() _wip_
-  * [tiles JS]() _wip_
-
-* **Config**
-  * [Layout]() _wip_
-  * [Properties.json]() _wip_
+* :anchor: [Code Overview](https://github.com/the-maux/Chartboard/wiki/Code-Overview)  
+* :underage: [Test&Quality](https://github.com/the-maux/Chartboard/wiki/Quality-Source)
+* :hammer: [C.I & C.D archi](https://github.com/the-maux/Chartboard/wiki/C.I-C.D)  
+* :octocat: [Migration story](https://github.com/the-maux/Chartboard/wiki/Chartboard-migration)  :heavy_heart_exclamation:
